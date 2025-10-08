@@ -1,0 +1,112 @@
+{
+  "placeholderImages": [
+    {
+      "id": "wellness-diet",
+      "description": "A vibrant plate of healthy food.",
+      "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxoZWFsdGh5JTIwZm9vZHxlbnwwfHx8fDE3NTkzODc4MDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "healthy food"
+    },
+    {
+      "id": "wellness-exercise",
+      "description": "A person doing yoga in a serene environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1604046767104-e53cd9f82be5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx5b2dhJTIwcGVhY2V8ZW58MHx8fHwxNzU5NDg3MzQzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga peace"
+    },
+    {
+      "id": "wellness-mental-health",
+      "description": "A calm and meditative scene.",
+      "imageUrl": "https://images.unsplash.com/photo-1610953233014-c1824324d3a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtZWRpdGF0aW9uJTIwY2FsbXxlbnwwfHx8fDE3NTk0MzQwMDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "meditation calm"
+    },
+    {
+      "id": "community-banner",
+      "description": "A diverse group of people supporting each other.",
+      "imageUrl": "https://images.unsplash.com/photo-1553073520-80b5ad5ec870?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb21tdW5pdHklMjBzdXBwb3J0fGVufDB8fHx8MTc1OTM5MzQ5MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community support"
+    },
+    {
+      "id": "hospital-1",
+      "description": "Exterior of HCG Cancer Centre in Bengaluru.",
+      "imageUrl": "https://images.unsplash.com/photo-1586773860417-e4526c492c55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxob3NwaXRhbCUyMGV4dGVyaW9yfGVufDB8fHx8MTc2MDM0MzE1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern hospital"
+    },
+    {
+      "id": "hospital-2",
+      "description": "Entrance of Kidwai Memorial Institute of Oncology in Bengaluru.",
+      "imageUrl": "https://images.unsplash.com/photo-1631217871316-243b44888377?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjbGluaWMlMjBlbnRyYW5jZXxlbnwwfHx8fDE3NjAzNDMyMDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "clinic entrance"
+    },
+    {
+      "id": "hospital-3",
+      "description": "Manipal Hospital building in Bengaluru.",
+      "imageUrl": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxob3NwaXRhbCUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2MTExMTg0NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "city hospital"
+    },
+    {
+      "id": "hospital-4",
+      "description": "Exterior of Cytecare Cancer Hospitals in Bengaluru.",
+      "imageUrl": "https://images.unsplash.com/photo-1616642764524-41d7b37c22a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxNXx8aGVhbHRoY2FyZSUyMGJ1aWxkaW5nfGVufDB8fHx8MTc2MTExMTg5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "specialty clinic"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar 1",
+      "imageUrl": "https://images.unsplash.com/photo-1600180758890-6b94519a8ba6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTkzOTU3Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "User avatar 2",
+      "imageUrl": "https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3b21hbiUyMHNtaWxpbmd8ZW58MHx8fHwxNzU5NDU5NjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "User avatar 3",
+      "imageUrl": "https://images.unsplash.com/photo-1568602471122-7832951cc4c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtYW4lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NTk0NzE4Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "user-avatar-4",
+      "description": "User avatar 4",
+      "imageUrl": "https://images.unsplash.com/photo-1620475887186-6e217289a5d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzZW5pb3IlMjBwZXJzb258ZW58MHx8fHwxNzU5NDI0OTk1fDA&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "senior person"
+    },
+    {
+      "id": "resource-diagnosis",
+      "description": "A doctor explaining a diagnosis to a patient.",
+      "imageUrl": "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "doctor patient"
+    },
+    {
+      "id": "resource-nutrition",
+      "description": "A close-up of a healthy, colorful salad.",
+      "imageUrl": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "healthy salad"
+    },
+    {
+      "id": "resource-financial",
+      "description": "Someone reviewing financial documents with a calculator.",
+      "imageUrl": "https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "financial documents"
+    },
+    {
+      "id": "resource-communication",
+      "description": "Two people having a supportive, heartfelt conversation.",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "supportive conversation"
+    },
+    {
+      "id": "resource-side-effects",
+      "description": "A brain scan representing cognitive function or chemo brain.",
+      "imageUrl": "https://images.unsplash.com/photo-1628771065518-0d82f1938462?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "brain scan"
+    },
+    {
+      "id": "resource-support-group",
+      "description": "A group of diverse people sitting in a circle for a support meeting.",
+      "imageUrl": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=1949&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "imageHint": "support group"
+    }
+  ]
+}
